@@ -7,7 +7,7 @@
 
 ### Shadowrocket
 
-step1: 点击链接，生成二维码
+step1: 修改链接，浏览器打开，生成二维码
 
  - 香港节点： 打开 `https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vhk.wxiang.cc:443#vhk.wxiang.cc%3A443`
  - 美国节点： 打开 `https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vus.wxiang.cc:443#vus.wxiang.cc%3A443`
@@ -16,7 +16,7 @@ step2: 扫码导入节点
 
 ### v2rayN
 
-step1: 复制节点链接到剪切板
+step1: 修改节点链接，复制到剪切板
 
   - 香港节点：`trojan://密钥@vhk.wxiang.cc:443#vhk.wxiang.cc%3A443`
   - 美国节点：`trojan://密钥@vus.wxiang.cc:443#vus.wxiang.cc%3A443`
@@ -27,7 +27,7 @@ step2: 打开 v2rayN, 右击菜单，点击从剪切板导入 URL（或 Ctrl + V
 
 step1: 创建 bkvpn.yaml 文件
 
-step2: 复制下面的内容到 bkvpn.yaml
+step2: 修改内容，复制内容，保存到 bkvpn.yaml
 
 ```yaml
 proxies:
