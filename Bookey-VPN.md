@@ -14,6 +14,15 @@ step1: 点击链接，生成二维码
 
 step2: 扫码导入节点
 
+### v2rayN
+
+step1: 复制节点链接到剪切板
+
+  - 香港节点：`trojan://密钥@vhk.wxiang.cc:443#vhk.wxiang.cc%3A443`
+  - 美国节点：`trojan://密钥@vus.wxiang.cc:443#vus.wxiang.cc%3A443`
+
+step2: 打开 v2rayN, 右击菜单，点击从剪切板导入 URL（或 Ctrl + V）
+
 ### Clash for windows
 
 step1: 创建 bkvpn.yaml 文件
