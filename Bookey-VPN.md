@@ -9,8 +9,8 @@
 
 step1: 点击链接，生成二维码
 
- - 香港节点： 打开 https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vhk.wxiang.cc:443#vhk.wxiang.cc%3A443
- - 美国节点： 打开 https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vus.wxiang.cc:443#vus.wxiang.cc%3A443
+ - 香港节点： 打开 `https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vhk.wxiang.cc:443#vhk.wxiang.cc%3A443`
+ - 美国节点： 打开 `https://api.qrserver.com/v1/create-qr-code/?size=400x400&data=trojan://密钥@vus.wxiang.cc:443#vus.wxiang.cc%3A443`
 
 step2: 扫码导入节点
 
